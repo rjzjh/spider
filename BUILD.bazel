@@ -1,0 +1,23 @@
+load("@rules_rust//rust:defs.bzl", "rust_binary")
+
+package(default_visibility = ["//visibility:public"])
+
+rust_binary(
+    name = "login_http",
+    srcs = glob(["examples/login_http.rs"]),
+    deps = [
+        "@crates_io//:reqwest",
+        "@crates_io//:regex",
+        "@crates_io//:scraper",
+        "@crates_io//:serde",
+        "@crates_io//:serde_json",
+        "@crates_io//:tokio",
+        "//spider",
+    ],
+    edition = "2021",
+    rustc_flags = [
+        "--cfg", "tokio_unstable",
+        "-C", "target-feature=+crt-static",
+    ],
+    visibility = ["//visibility:public"],
+)

@@ -1,0 +1,52 @@
+load("@rules_rust//rust:defs.bzl", "rust_library")
+
+package(default_visibility = ["//visibility:public"])
+
+rust_library(
+    name = "spider",
+    srcs = glob(
+        [
+            "src/**/*.rs",
+        ],
+        exclude = [
+            "src/features/chrome*.rs",
+            "src/features/chrome_args.rs",
+        ],
+    ),
+    deps = [
+        "@crates_io//:ahash",
+        "@crates_io//:bytes",
+        "@crates_io//:case_insensitive_string",
+        "@crates_io//:hashbrown",
+        "@crates_io//:h2",
+        "@crates_io//:lazy_static",
+        "@crates_io//:lol_html",
+        "@crates_io//:log",
+        "@crates_io//:num_cpus",
+        "@crates_io//:percent-encoding",
+        "@crates_io//:phf",
+        "@crates_io//:pin-project-lite",
+        "@crates_io//:regex",
+        "@crates_io//:reqwest",
+        "@crates_io//:serde",
+        "@crates_io//:serde_json",
+        "@crates_io//:smallvec",
+        "@crates_io//:string_concat",
+        "@crates_io//:strum",
+        "@crates_io//:tokio",
+        "@crates_io//:tower",
+        "@crates_io//:url",
+        "@crates_io//:auto_encoder",
+        "@crates_io//:aho-corasick",
+        "//spider_agent_types",
+    ],
+    edition = "2021",
+    proc_macro_deps = [
+        "@crates_io//:strum",
+    ],
+    rustc_flags = [
+        "--cfg", "tokio_unstable",
+        "--cfg", 'feature="sync"',
+    ],
+    visibility = ["//visibility:public"],
+)

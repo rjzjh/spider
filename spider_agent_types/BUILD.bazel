@@ -1,0 +1,16 @@
+load("@rules_rust//rust:defs.bzl", "rust_library")
+
+package(default_visibility = ["//visibility:public"])
+
+rust_library(
+    name = "spider_agent_types",
+    srcs = glob(["src/**/*.rs"]),
+    deps = [
+        "@crates_io//:serde",
+        "@crates_io//:serde_json",
+        "@crates_io//:aho-corasick",
+        "@crates_io//:llm_models_spider",
+    ],
+    edition = "2021",
+    visibility = ["//visibility:public"],
+)

@@ -1,0 +1,93 @@
+<html data-debug-enabled="true" data-locale="zh"><head><div><script type="text/javascript">var require = {
+  "waitSeconds" : 300,
+  "shim" : {
+    "hcharts-exp" : [
+      "hcharts"
+    ],
+    "hcharts" : [
+      "jquery"
+    ],
+    "highcharts-excel" : [
+      "hcharts",
+      "hcharts-exp"
+    ]
+  },
+  "baseUrl" : "/modules"
+};
+</script><script type="text/javascript">window.contextpath='';window.lan='zh';window.rjzjhjs='/assets/meta/rjzjh/855f3500';window.ajaxcontext=''</script><script src="/assets/meta/4d2aa19b/tapestry5/require.js" type="text/javascript"></script><script src="/assets/meta/dfc8d0e0/tapestry5/underscore-1.13.6.js" type="text/javascript"></script><script src="/assets/meta/97fe171a/tapestry5/t53-compatibility.js" type="text/javascript"></script><script src="/assets/meta/ab7edec7/tapestry5/jquery.js" type="text/javascript"></script><script src="/assets/meta/rjzjh/855f3500/config.js" type="text/javascript"></script><script src="/assets/meta/rjzjh/8fe6fb44/jquery-easyui/jquery.easyui.min.js" type="text/javascript"></script><script src="/assets/meta/rjzjh/69a99561/jquery-easyui/locale/easyui-lang-zh_CN.js" type="text/javascript"></script><script type="text/javascript">require(["t5/core/pageinit"], function(pi) { pi([], [
+  "t5/core/forms",
+  [
+    "init:initGlobal",
+    {}
+  ]
+]); });</script></div><meta content="Apache Tapestry Framework (version 5.9.0)" name="generator"/><meta charset="UTF-8"/><title module="3" isMenu="true">任务管理</title><link type="text/css" rel="stylesheet" href="/assets/meta/abddeba0/tapestry5/font_awesome/css/font-awesome.css"/><link type="text/css" rel="stylesheet" href="/assets/meta/5f95a7ec/tapestry5/tapestry.css"/><link type="text/css" rel="stylesheet" href="/assets/meta/c81e9337/tapestry5/exception-frame.css"/><link type="text/css" rel="stylesheet" href="/assets/meta/8dcee84b/tapestry5/tapestry-console.css"/><link type="text/css" rel="stylesheet" href="/assets/meta/rjzjh/6ecc7433/jquery-easyui/themes/material-teal/easyui.css"/><link type="text/css" rel="stylesheet" href="/assets/meta/rjzjh/3d92efe5/jquery-easyui/themes/icon.css"/><style rel="stylesheet/scss" type="text/css">
+*{ margin: 0; padding: 0;}
+ul{ list-style: none;}
+.duckula{ background: #ecf9ff; height: 100vh; width: 100vw;}
+.top{ display:flex; justify-content:space-between; padding: 30px 60px;}
+.logo{ position: relative; padding-top: 3px;}
+.logo i { position: absolute; background: #fcb303; border-radius: 20px; height:20px; width: 20px;
+right: 18px; font-size: 14px; line-height: 20px; font-style: normal; color: #fff; text-align: center;
+top: 0; font-family: "Avenir"; font-weight:900;}
+.main{ display: flex; width:78%; margin:0 auto; align-items:center;
+justify-content:space-between; height: calc(100vh - 230px)}
+.main .pic{ height: 100%; width: 100%; display: flex; justify-content: center; align-items: center}
+.form-inline{ width: 400px;}
+.form-inline .button{ margin-top: 30px;}
+.form-inline .input-group{ height: 46px; overflow: hidden;
+margin-bottom: 20px;
+width: 100%;
+border-radius: 4px; border: solid 1px #c2cdd2; display: flex;}
+.input-group-prepend{ flex-basis:49px; border-right: solid 1px #c2cdd2;
+text-align: center; line-height: 42px; background: #eaecf0}
+.form-control{ width: 350px; text-indent:12px; font-size: 14px; color: #444;
+height:46px; border: 0; background: #fff; }
+.input-group-text{ display: flex; align-content: center; height: 46px; justify-content: center;}
+.input-group-text img{ display: block}
+.button{ display: flex; justify-content: space-between;}
+.button button{ display: block; border: 0; height: 46px;
+width: 100%; letter-spacing: 2px; font-size: 14px;
+border-radius: 4px}
+.btn1{ background: #03a9f5; color: #fff;margin-right:40px; }
+.btn2{ background: #a4afb6; color: #fff}
+.footer{
+font-family: "Avenir";
+position: fixed;
+height: 36px;line-height: 36px;
+padding: 0 20px;
+color: #fff;
+background: #343536;
+width: calc(100% - 100px);
+bottom: 0;
+left: 30px;
+}
+.fix{ display: flex; justify-content:space-between; font-size: 12px;
+}
+ul{ display: flex;}
+ul li{ padding-left: 10px;}
+ul li img{ opacity: .8; transition-duration: .26s;}
+ul li img:hover{ opacity: 1;}
+li.more{ position: relative}
+.more .wei{ position: absolute; bottom:32px; right: 0; display: none}
+.more:hover .wei{ display: block;}
+input::-webkit-input-placeholder {
+/* WebKit browsers */
+color: #dddddd;
+}
+input:-moz-placeholder {
+/* Mozilla Firefox 4 to 18 */
+color: #dddddd;
+}
+input::-moz-placeholder {
+/* Mozilla Firefox 19+ */
+color: #dddddd;
+}
+input::-ms-input-placeholder {
+/* Internet Explorer 10+ */
+color: #dddddd;
+}
+</style><meta content="Login" name="tapestry-page-name"/><!--[if IE 9]><style type="text/css">.pageloading-mask{opacity:0.25;}</style><![endif]--><!--[if lt IE 9]><style type="text/css">.pageloading-mask{filter:alpha(opacity=25);}</style><![endif]--></head><body data-page-initialized="false"><section class="duckula"><section class="top"><section class="logo"><i>3</i><img height="38" src="/assets/meta/50afeac5/resource/images/login/logo_01.png"/></section><section class="info"><img height="44" src="/assets/meta/855c5312/resource/images/login/logo_02.png"/></section></section><section class="main"><section class="pic"><img height="300" src="/assets/meta/c07d9fad/resource/images/login/pic_03.png"/></section><section class="pic"><form class="form-inline" data-validate="submit" data-generator="tapestry/core/form" action="/zh/login.form" method="post" id="form"><input value="0UOyaM+b6qfX3K2QPrF9ZQGFkDk=:H4sIAAAAAAAA/1vzloG1XJhBwCc/PTPPqrg0KTezJKm0xIihuIjBIb8oXS+xIDE5I1WvJLEgtbikqNJULzm/KDUnMwlI5xbk56XmlRTrBYO1qQQU5SenFheDecXFmfl5v01/a8d+bLrAxMDkw8CRnJMJVO2ZUsIg5JOVWJaon5OYl64fXFKUmZdu7cPAnZqTmgtU4JeYm1rIUMfAWFFQwsCFcBEKBwBxptLQtwAAAA==" name="t:formdata" type="hidden"></input><div class="input-group"><div class="input-group-prepend"><div class="input-group-text"><img height="28" src="/assets/meta/ac1a0159/resource/images/login/use.png" style="padding-top:8px;"/></div></div><input placeholder="Username" name="userName" class="form-control" type="text" id="username"></input></div><div class="input-group"><div class="input-group-prepend"><div class="input-group-text"><img height="24" src="/assets/meta/350f5af3/resource/images/login/mima.png" style="padding-top:10px;"/></div></div><input placeholder="password" name="pwd" class="form-control" type="password" id="password"></input></div><div class="button"><input style="display: block; border: 0; height: 46px;             width: 100%; letter-spacing: 2px; font-size: 14px;             border-radius: 4px" value="登陆" id="submitbut2" class="btn1" data-submit-mode="normal" name="submitbut2" type="submit"></input><button class="btn2" type="reset">重置</button></div></form></section></section><section class="footer"><div class="fix"><div>Copyright © 2016-2021 Duckula. All rights reserved.</div><ul><li class="more"><div class="wei"><img width="130" src="/assets/meta/b3e0573e/resource/images/login/weiLarge.png"/></div><img width="23" src="/assets/meta/4b09645e/resource/images/login/wei.png" style="padding-top: 9px;"/></li><li><img width="20" src="/assets/meta/e393d852/resource/images/login/github.png" style="padding-top: 8px;"/></li></ul></div></section></section></body><script>
+if(parent.modules){//sesseion超时时退到登陆页面要在父窗口打开
+parent.location.href=window.location.href;
+}
+</script></html>

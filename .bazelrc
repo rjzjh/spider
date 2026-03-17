@@ -1,0 +1,5 @@
+build --incompatible_enable_cc_toolchain_resolution
+
+build:rust --@rules_rust//rust/settings:experimental_use_global_executable_for_toolchain
+
+try-import %workspace%/.bazelrc.local
